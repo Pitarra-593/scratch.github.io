@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Inicio | Proyecto Scratch</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', Arial, sans-serif;
+}
+
+body{
+  background:#f4f6fb;
+  color:#333;
+  line-height:1.7;
+}
+
+header{
+  background:#6f42c1;
+  color:white;
+  padding:20px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+header h1{
+  font-size:1.5rem;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+  font-weight:500;
+  position:relative;
+}
+
+nav a::after{
+  content:"";
+  position:absolute;
+  width:0;
+  height:2px;
+  bottom:-5px;
+  left:0;
+  background:#ffca28;
+  transition:.3s;
+}
+
+nav a:hover::after{
+  width:100%;
+}
+
+.hero{
+  background:linear-gradient(135deg,#6f42c1,#9b6dff);
+  height:120px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+section{
+  max-width:1100px;
+  margin:20px auto;
+  padding:20px 30px 30px;
+}
+
+h2{
+  color:#6f42c1;
+  margin-bottom:20px;
+  font-size:2rem;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:14px;
+  box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.grid-2{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+}
+
+.link-box{
+  background:#fff;
+  border-left:6px solid #6f42c1;
+  padding:20px;
+  border-radius:10px;
+}
+
+footer{
+  background:#2d2d2d;
+  color:white;
+  text-align:center;
+  padding:30px;
+  margin-top:40px;
+}
+
+@media(max-width:768px){
+  .grid-2{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Proyecto Scratch Educativo</h1>
+<nav>
+<a href="index.html">Inicio</a>
+<a href="resumen.html">Resumen</a>
+<a href="memoria.html">Memoria</a>
+<a href="tecnica.html">Técnica</a>
+<a href="recursos.html">Recursos</a>
+</nav>
+</header>
+
+<div class="hero">
+<img src="imagess.png" alt="Scratch Logo" style="max-width:300px;">
+</div>
+
+<section>
+<h2>Introducción</h2>
+<div class="grid-2">
+<div class="card">
+<p>
+Este proyecto educativo tiene como propósito fortalecer el pensamiento lógico y la programación básica en estudiantes de primero de bachillerato mediante la creación de videojuegos educativos usando la plataforma Scratch.
+</p>
+<p>
+La educación actual exige la integración de herramientas tecnológicas que fomenten el aprendizaje activo, la creatividad y la resolución de problemas.
+</p>
+<p>
+Scratch permite a los estudiantes aprender programación de forma visual, sencilla y motivadora, convirtiéndolos en creadores de tecnología y no solo consumidores.
+</p>
+</div>
+<div>
+<img src="images.jpg" alt="Scratch en uso" style="width:100%;border-radius:16px;">
+</div>
+</div>
+</section>
+
+<section>
+  <h2>Ejemplo de Videojuego Educativo</h2>
+  <div class="card" style="text-align:center;">
+    <p style="margin-bottom:20px;">
+      A continuación se presenta un videojuego educativo desarrollado en Scratch,
+      el cual se ejecuta directamente en esta página como ejemplo práctico del proyecto.
+    </p>
+
+    <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+      <iframe 
+        src="https://scratch.mit.edu/projects/1259661350/embed"
+        style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+<p>Proyecto educativo Scratch | 2025 - 2026</p>
+</footer>
+
+</body>
+</html>
